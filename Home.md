@@ -19,8 +19,14 @@ This gem includes a suite of tools for managing [webmentions](https://indieweb.o
 
 There are also a few [JavaScript enhancement features](#javascript-enhancements) available.
 
-Other topics you might be interested in:
+## Supported webmentions
 
-* **[Configuration](#configuration)** - How to configure yoru installation
-* **[Performance Tuning](#performance-tuning-your-build)** - How to speed up (or at least manage) your build time
-* **[Debugging](#debugging)** - Print debugging info to the command line
+All inbound webmentions of your posts are collected (see below for [info on adding pages & collections into the mix](#whats-checked)). The following are able to be distilled and handled separately:
+
+* bookmarks,
+* links,
+* likes,
+* posts,
+* replies,
+* reposts, and
+* RSVPs.
