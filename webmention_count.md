@@ -1,0 +1,13 @@
+Displays a count of webmentions for the current `page.url`:
+
+```liquid
+{% webmention_count page.url %}
+```
+
+The output will be a number.
+
+You can optionally filter this number by one or more supported webmention types. For instance, if you only wanted posts and replies, you could use this format:
+
+```liquid
+{% webmention_count page.url posts replies %}
+```
